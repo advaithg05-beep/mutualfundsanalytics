@@ -1,0 +1,24 @@
+DATA QUALITY SUMMARY
+
+Date: 24-06-2026
+
+1. Total NAV files ingested: 6
+
+2. Missing Values:
+   - No significant missing values observed in the NAV datasets.
+
+3. Duplicate Rows:
+   - No duplicate rows found.
+
+4. Data Types:
+   - Data types are consistent across all files.
+
+5. API Status:
+   - NAV data successfully fetched from MFAPI.
+
+6. Output Files Generated:
+   - Individual NAV CSV files saved in data/raw/
+   - Combined master file saved as nav_history_master.csv in data/processed/
+
+7. Overall Assessment:
+   - Data quality is good and suitable for further analysis.
